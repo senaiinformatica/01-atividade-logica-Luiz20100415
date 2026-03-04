@@ -1,0 +1,20 @@
+1-Acordar
+2-pegar a toalha
+3-ir ao banheiro
+4-escovar os dentes
+5-tomar um banho
+6-sair do banheiro 
+7-se arrumar
+8-ir a cozinha 
+9-tomar um café da manha 
+10-sair de casa
+11-pegar o ônibus 
+12-descer do ônibus na estação
+13-pegar o trem
+14-descer na estação de São Caetano
+15-ir a escola 
+16-estudar
+17-sair da escola 
+18-ir ate o SENAI 
+19-passar o cartão 
+20-ir a sala de aula
